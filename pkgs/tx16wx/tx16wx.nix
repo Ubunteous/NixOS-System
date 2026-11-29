@@ -1,8 +1,3 @@
-# rb7b9z6x2pv7q3cj74z5rapn6za52d09-tx16wx/clap/TX16Wx.clap
-# fvzm7ibrdgfx3hpdgxdkwampmillvrsx-tx16wx/lib/lib/clap/TX16Wx.clap
-# 7cpih7n62fs5lzg59ww0yc3s9bjx7rji-tx16wx/lib/lib/clap/TX16Wx.clap
-# gm4f56l7355q2xmsk83q2jfira9wmh01-tx16wx/lib/lib/clap/TX16Wx.clap
-
 {
   stdenv,
   fetchurl,
