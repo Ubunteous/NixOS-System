@@ -17,6 +17,7 @@ in {
       settings = {
         General = {
           savePath = "${config.home.homeDirectory}/Pictures/Screenshots";
+          useX11LegacyScreenshot = true;
         };
       };
     };
