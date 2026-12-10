@@ -12,7 +12,7 @@
   j-8 = {
     name = "TAL-J-8";
     url = "https://tal-software.com/downloads/plugins/TAL-J-8_64_linux.zip";
-    sha256 = "sha256-Afrszbx2frNGpuz9Bobnm+dvcvJvC86at//+gw9zSSQ=";
+    sha256 = "sha256-5n41g0oPJjQTuYsMxWteJFxcXITbZShAWhZ7GgCuT6c=";
   };
 
   j-8x = {
@@ -30,19 +30,19 @@
   bassline-101 = {
     name = "TAL-BassLine-101";
     url = "https://tal-software.com/downloads/plugins/TAL-BassLine-101_64_linux.zip";
-    sha256 = "sha256-u6lOx2PPYNFRueTOPHeFgSNGRbKCYk1JM3CwTil+l+E=";
+    sha256 = "sha256-Gc3CaWxaeGU4nieMnJXoSnTlXLoDFLYe7prQxVQ9Uk0=";
   };
 
   drum = {
     name = "TAL-Drum";
     url = "https://tal-software.com/downloads/plugins/TAL-Drum_64_linux.zip";
-    sha256 = "sha256-tt6DVXU1XJ4/Wcux8GLPRc7iRYwWL1Xun7FSKs9wolY=";
+    sha256 = "sha256-gNaxnwzRL9syUJkI/zRbgXwwFY9KJtKEMs1i1AscHOY=";
   };
 
   sampler = {
     name = "TAL-Sampler";
     url = "https://tal-software.com/downloads/plugins/TAL-Sampler_64_linux.zip";
-    sha256 = "sha256-pFXdwORyR1cfrrIQL57dq0ikyc4Oh3I5vi4UgaTjh7k=";
+    sha256 = "sha256-nRnjnYqZhVEnkz5iVilGYBif87AQpl5rg9CAaJE6m14=";
   };
 
   mod = {
@@ -64,7 +64,7 @@
   eq = {
     name = "TAL-EQ";
     url = "https://tal-software.com/downloads/plugins/TAL-EQ_64_linux.zip";
-    sha256 = "sha256-XwJWvChkL3pkwhFB+YyOT6qp8FaFExjoFI8woQhuYnE=";
+    sha256 = "sha256-nnNI94cgV1rcRKfus6YZnt2VKjm1S3X+DKFviMAtkyE=";
   };
 
   g-verb = {
