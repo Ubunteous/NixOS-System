@@ -2,7 +2,13 @@
   pkgs,
   autoPatchelfHook,
   stdenv,
+  #
+  glib,
   gtk3,
+  cairo,
+  libxcb-util,
+  libxcb-keysyms,
+  #
   name,
   url,
   sha256,
