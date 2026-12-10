@@ -39,18 +39,22 @@ let
       mkIf (pathExists "${pluginPkg}/lib/vst3/${pluginName}/ColorSchemes")
         {
           source = "${pluginPkg}/lib/vst3/${pluginName}/ColorSchemes";
-          # recursive = true;
+          recursive = if "${pluginName}" == "apQualizr2" then true else false; # to allow DeepBlue.xml copy
         };
+
+    "apulSoft/${pluginName}/ColorSchemes/DeepBlue.xml" = mkIf ("${pluginName}" == "apQualizr2") {
+      source = ../../files/apulSoft/apQualizr.xml;
+    };
 
     # Extra: triggers for apTrigga
   }) pluginsPkgsByName;
 in
-  {
-	options.home.music.apulsoft = {
-      enable = mkEnableOption "Enable support for apulsoft plugins";
-	};
+{
+  options.home.music.apulsoft = {
+    enable = mkEnableOption "Enable support for apulsoft plugins";
+  };
 
-	config = mkIf (homecfg.enable && cfg.enable) {
+  config = mkIf (homecfg.enable && cfg.enable) {
     home.packages = (attrValues pluginsPkgsByName);
     xdg.configFile = filesForPlugins;
   };
