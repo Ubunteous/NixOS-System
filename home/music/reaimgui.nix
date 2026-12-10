@@ -10,7 +10,7 @@ let
   cfg = config.home.music.reaimgui;
   homecfg = config.home;
 
-  reaimgui = (pkgs.callPackage ../../pkgs/reaimgui/reaimgui.nix { });
+  reaimgui = (pkgs.callPackage ../../pkgs/reaper/reaimgui/reaimgui.nix { });
 in
 {
   options.home.music.reaimgui = {

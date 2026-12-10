@@ -3,18 +3,26 @@
   stdenv,
   fetchurl,
   autoPatchelfHook,
+  #
   cairo,
-  libepoxy,
+  fontconfig,
+  freetype,
+  glib,
   gtk3,
+  libepoxy,
+  libpng,
+  zlib,
 }:
 
-stdenv.mkDerivation rec {
-  pname = "reaimgui";
-  version = "0.9.3.2";
+let
+  version = "0.10.0.5";
+in
+stdenv.mkDerivation {
+  name = "reaimgui";
 
   src = fetchurl {
-    url = "https://github.com/cfillion/reaimgui/releases/download/v${version}/reaper_imgui-x86_64.so";
-    hash = "sha256-LNeek0+LXueqIR/8szpfPURCJdMw6UfEtip6ESDiPqQ=";
+    url = "https://codeberg.org/cfillion/reaimgui/releases/download/v${version}/reaper_imgui-x86_64.so";
+    hash = "sha256-uWejCzVvHGiatFfyzjk7k2Jn5Ch5OezmFuENdDmeKZc=";
   };
 
   dontUnpack = true;
@@ -23,15 +31,19 @@ stdenv.mkDerivation rec {
 
   buildInputs = [
     cairo
-    libepoxy
+    fontconfig
+    freetype
+    glib
     gtk3
-    stdenv.cc.cc.lib
+    libepoxy
+    libpng
+    zlib
   ];
 
   installPhase = ''
     runHook preInstall
-    install -Dm755 $src $out/UserPlugins/reaper_imgui-x86_64.so
-    runHook postInstall
+        install -Dm755 $src $out/UserPlugins/reaper_imgui-x86_64.so
+        runHook postInstall
   '';
 
   meta = {
