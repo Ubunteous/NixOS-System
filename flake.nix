@@ -8,7 +8,7 @@
   # sudo nixos-rebuild build --flake '.nix.d/#' beforehand
 
   inputs = {
-    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
 
     musnix.url = "github:musnix/musnix";
@@ -31,7 +31,7 @@
       # inputs.nixpkgs.follows = "nixpkgs-unstable";
 
       # stable release, may not work
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
 

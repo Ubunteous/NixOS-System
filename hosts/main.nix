@@ -195,8 +195,11 @@
     # stylix.enable = false;
     # input-remapper.enable = false; # for minecraft
 
-    visual_art.enable = true;
-    visual_art.wacom_kernel = true;
+    # disabled for 27.11 update as kdePackages.wacomtablet is deprecated. fix later when needed
+    visual_art = {
+      enable = false;
+      wacom_kernel = true;
+    };
   };
 
   #--------------------#

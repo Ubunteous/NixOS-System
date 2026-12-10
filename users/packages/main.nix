@@ -1,12 +1,19 @@
-{ config, lib, pkgs, user, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  user,
+  ...
+}:
 
 with lib;
 let
   cfg = config.user.packages.main;
   usercfg = config.user;
-in {
-  options.user.packages.main = {
-    enable = mkEnableOption "Install main packages";
+in
+  {
+	options.user.packages.main = {
+      enable = mkEnableOption "Install main packages";
   };
 
   config = mkIf (usercfg.enable && cfg.enable) {
@@ -120,7 +127,7 @@ in {
       # gpg --full-generate-key => gpg --symmetric <file> => gpg --decrypt <file>
       # gnupg # requires gpg-agent.enable = true;
       # pinentry # gpg interface
-      pinentry-gtk2 # gpg (gtk flavour)
+      # pinentry-gnome3 # gpg (gtk flavour)
 
       ###########
       #   CLI   #

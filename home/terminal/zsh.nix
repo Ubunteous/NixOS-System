@@ -1,11 +1,17 @@
-{ config, lib, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 with lib;
 let
   cfg = config.home.terminal.zsh;
   homecfg = config.home;
-in {
-  options.home.terminal.zsh = {
+in
+  {
+	options.home.terminal.zsh = {
     enable = mkEnableOption "Enable support for Zsh";
   };
 
@@ -71,7 +77,7 @@ in {
         # case insensitive completion
         autoload -Uz compinit && compinit
         zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
-        	
+
         # dircolrs.ansi-dark unavailable. maybe add later with nix
         # zstyle ':completion:*' list-colors ${config.home.homeDirectory}/dircolors.ansi-dark
 
@@ -152,15 +158,15 @@ in {
           src = pkgs.zsh-autosuggestions;
           file = "share/zsh-autosuggestions/zsh-autosuggestions.zsh";
         }
-        {
-          name = "completions";
-          src = pkgs.zsh-completions;
-        }
+        # # seems to have become slow in nix 11-26
+        # {
+        #   name = "completions";
+        #   src = pkgs.zsh-completions;
+        # }
         {
           name = "history-substring-search";
           src = pkgs.zsh-history-substring-search;
-          file =
-            "share/zsh-history-substring-search/zsh-history-substring-search.zsh";
+          file = "share/zsh-history-substring-search/zsh-history-substring-search.zsh";
         }
         {
           name = "powerlevel10k";

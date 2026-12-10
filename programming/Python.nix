@@ -43,6 +43,7 @@ in
                 # mido # midi
                 # pillow # PIL for embuary
 
+                zipfile2
                 pip # necessary for emacs anaconda mode
                 debugpy
                 # python-lsp-server
