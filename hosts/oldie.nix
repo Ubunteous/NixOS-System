@@ -12,7 +12,7 @@
     ../users
     ../wm
     ../lab
-    ../programming
+    ../languages
   ];
 
   languages = {

@@ -12,7 +12,7 @@
     ../lab
     ../users
     ../wm
-    ../programming
+    ../languages
   ];
 
   #--------------------#

@@ -1,13 +1,19 @@
 { user, lib, ... }:
 
-# Options: config, pkgs, lib, modulesPath, inputs, ... 
+# Options: config, pkgs, lib, modulesPath, inputs, ...
 # Help: man configuration.nix(5) or nixos-help’
 {
   ###############
   #   IMPORTS   #
   ###############
 
-  imports = [ ../core ../lab ../users ../wm ../programming ];
+  imports = [
+    ../core
+    ../lab
+    ../users
+    ../wm
+    ../languages
+  ];
 
   ########
   # CRON #
