@@ -41,15 +41,18 @@ in {
       # Dash is faster than bash
       binsh = "${pkgs.dash}/bin/dash";
 
-      # make keepassxc and vlc fonts bigger
-      # sessionVariables = {
+      sessionVariables = {
+        # force dark theme on gtk apps (see home/themes.nix)
+        ADW_DISABLE_PORTAL = "1";
+      };
+
       variables = {
         "QT_SCALE_FACTOR" = "1.25";
 
         # :dark will fix file-roller which defaults to a white theme
         # seems to work in the terminal but not here
         # export GTK_THEME=Arc-Dark:dark
-        "GTK_THEME" = "Arc-Dark:dark";
+        # "GTK_THEME" = "Arc-Dark:dark";
 
         # coloured man pages
         "MANROFFOPT" = "'-c'";

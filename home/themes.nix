@@ -27,12 +27,20 @@ in
     # nordic # also available on firefox
     # papirus-icon-theme
 
+    dconf.settings = {
+      "org/gnome/desktop/interface" = {
+        color-scheme = "prefer-dark";
+      };
+    };
+
     gtk = {
       enable = true;
 
       theme = {
-        name = "Arc-Dark";
-        package = pkgs.arc-theme;
+        # name = "Arc-Dark";
+        # package = pkgs.arc-theme;
+        name = "Adwaita-dark";
+        package = pkgs.gnome-themes-extra;
       };
       iconTheme = {
         name = "Papirus-Dark";
@@ -48,10 +56,18 @@ in
         package = pkgs.nordzy-cursor-theme;
       };
 
-      gtk4.theme = null; # required since v26.05
+      # required since v26.05 as home-manager is too hold
+      # use config.gtk.theme for the old behaviour, null for the new one
+      # gtk4.theme = null;
 
       gtk3.extraConfig = {
-        gtk-application-prefer-dark-theme = true;
+        gtk-application-prefer-dark-theme = 1;
+      };
+
+      gtk4 = {
+        extraConfig = {
+          gtk-application-prefer-dark-theme = 1;
+        };
       };
     };
   };

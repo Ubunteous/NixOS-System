@@ -12,7 +12,7 @@ with lib;
   # For unsupported apps: home.file."path/to/file".source = ./a/dotfile/repo/file;
 
   config.home = {
-    stateVersion = "23.11";
+    stateVersion = "26.05"; # was 23.11
     sessionVariables = {
       EDITOR = "emacs";
       BROWSER = "firefox";
