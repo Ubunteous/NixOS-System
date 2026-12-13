@@ -53,6 +53,7 @@ in {
         # seems to work in the terminal but not here
         # export GTK_THEME=Arc-Dark:dark
         # "GTK_THEME" = "Arc-Dark:dark";
+        "GTK_THEME" = "Adwaita-dark:dark";
 
         # coloured man pages
         "MANROFFOPT" = "'-c'";
