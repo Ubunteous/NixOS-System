@@ -33,6 +33,12 @@
     sha256 = "sha256-MYIvdOdzdcGFNQEPu2mAF50ROYUsO9ji1JXmLwDBtuM=";
   };
 
+  tyrell-pro = {
+    name = "TyrellPro";
+    url = "https://dl.u-he.com/betas/public/tyrellpro/TyrellPro_090_public_beta_23941_Linux.tar.xz";
+    sha256 = "sha256-YDbsRQ7KVlGt/ATqlQaR+TqAgXH32AHCCJkbyKH5pjc=";
+  };
+
   zebralette3 = {
     name = "Zebralette3";
     url = "https://dl.u-he.com/releases/Zebralette3_300_20399_Linux.tar.xz";
