@@ -37,10 +37,10 @@ in
       enable = true;
 
       theme = {
-        # name = "Arc-Dark";
-        # package = pkgs.arc-theme;
-        name = "Adwaita-dark";
-        package = pkgs.gnome-themes-extra;
+        name = "Arc-Dark";
+        package = pkgs.arc-theme;
+        # name = "Adwaita-dark";
+        # package = pkgs.gnome-themes-extra;
       };
       iconTheme = {
         name = "Papirus-Dark";
